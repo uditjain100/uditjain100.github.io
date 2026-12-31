@@ -694,6 +694,10 @@ img.rounded-pill {
   margin-bottom: 40px;
 }
 
+#chevronDetails {
+  flex-direction: row-reverse;
+}
+
 #cdotLeft,
 #chevronLeft,
 #intelLeft {
@@ -734,6 +738,16 @@ img.rounded-pill {
   border: none;
   border-left: 1px solid black;
   border-bottom: 0.2px black solid;
+}
+
+#chevronLeft {
+  border-right: none;
+  border-left: 1px solid black;
+}
+
+#chevronRight {
+  border-left: none;
+  border-right: 1px solid black;
 }
 
 #intelLeft .card-body,
